@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | VitalSelfie</title>
+<meta name="description" content="How VitalSelfie handles your information.">
+<meta name="theme-color" content="#d9e9de">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap legal">
+<header class="top"><a class="brand" href="../"><img src="../logo.png" alt="">VitalSelfie</a>
+<nav><a href="../#support">Support</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></nav></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="updated">Last updated: 23 December 2026</p>
+<p>VitalSelfie ("the app") is made by Vitalijus Žiauga, Lithuania ("we", "us"), the controller of the personal data described here. This policy explains what happens to your information when you use the app.</p>
+<p><strong>The short version:</strong> your face scans are analysed on your iPhone, in real time, and the video is never saved or sent anywhere. Your results stay on your iPhone. There are no ads and no tracking. Your health data never leaves your device unless you choose to: saving to Apple Health, or (Pro) signing in with Apple to back up your history. We collect anonymous crash reports (you can turn them off) and, only if you agree, anonymous usage data. The app reads only sleep, steps and workouts from Apple Health, and only if you allow it.</p>
+<hr>
+<h2>1. Camera and face data</h2>
+<p>To measure your heart rate, heart rate variability (HRV), breathing and stress, the app uses your iPhone's front camera and TrueDepth sensor:</p>
+<ul>
+<li><strong>Colour video.</strong> The app reads tiny colour changes in the skin of your face (remote photoplethysmography). Each frame is reduced to a few average colour values on your iPhone and then discarded. <strong>Video and photos are never saved or uploaded.</strong> For the skin scan, up to four still pictures are held in your iPhone's memory, analysed there, and one is shown to you on the results page. They are erased from memory when you leave the results and are never written to storage.</li>
+<li><strong>Face geometry.</strong> Apple's ARKit face tracking gives the app the position and shape of your face. It is used in real time to:</li>
+<ul>
+<li>check you are centred and still;</li>
+<li>estimate breathing and blinks;</li>
+<li>draw the live 3D face on the home screen.</li>
+</ul>
+</ul>
+<p>Face geometry is <strong>not stored, not sent off your device, not shared with anyone and not used to identify you</strong>.</p>
+<ul>
+<li><strong>Eye and skin readings.</strong> Some results come from your face during the scan: blink rate, eye openness, and skin redness, spots, under-eye darkness, shine and evenness. They are calculated on your iPhone and saved only as numbers with that scan.</li>
+</ul>
+<p>Without face tracking there is no scan and no result: the app never makes up numbers.</p>
+<p>The app uses the camera only while you are on the home screen (for the live face, if you have it turned on) or doing a scan. You can turn camera access off at any time in <strong>iOS Settings › VitalSelfie</strong>.</p>
+<h2>2. Information stored on your iPhone</h2>
+<p>The app stores the following on your iPhone, inside the app's private storage. Unless you turn on Backup &amp; sync (section 3a), it stays <strong>only on your iPhone</strong>:</p>
+<div class="scroll"><table>
+<tr><th>What</th><th>Examples</th><th>Why</th></tr>
+<tr><td>Scan results</td><td>Date, length, heart rate, HRV, breathing rate, stress score, signal quality, eye and skin readings</td><td>Show your results, history, trends and insights</td></tr>
+<tr><td>Check-ins (optional)</td><td>Mood, energy and sleep ratings, sleep hours, habit tags, notes</td><td>Show how your days relate to your results</td></tr>
+<tr><td>Plan activity</td><td>Which daily habits you ticked off</td><td>Track your plan and streaks</td></tr>
+<tr><td>Your profile</td><td>First name, goals, usual stress level, sleep and activity answers, age range, reminder times, scan length</td><td>Personalise your plan, headlines and reminders</td></tr>
+</table></div>
+<p>Unless you turn on Backup &amp; sync, we cannot see any of it. Some of it describes your health and wellbeing, so treat your iPhone accordingly; we recommend a passcode or Face ID.</p>
+<p>Your device backups (iCloud Backup or a computer backup) may include this data, depending on your iOS settings. Apple handles those backups under its own privacy policy.</p>
+<h2>3. Apple Health (optional, Pro)</h2>
+<p>If you turn on <strong>Save scans to Apple Health</strong>, the app writes the heart rate, HRV (SDNN) and breathing rate from your scans to Apple Health, with your permission.</p>
+<ul>
+<li>Scan results are <strong>only written</strong>; the app does not read them back.</li>
+<li>Breathing and meditation sessions can be saved as <strong>Mindful Minutes</strong>.</li>
+<li>If you connect Apple Health in Insights or in the Consistent bedtime habit, the app <strong>reads sleep (time in bed and asleep), steps and workouts</strong> for the last 3 months. They are used on your iPhone to show what affects your HRV, to compute readiness, to tick off your bedtime habit and to time your wake-up reminder. They are not included in cloud backup and are never shared. Stop any time in the Health app (profile › Apps › VitalSelfie).</li>
+<li>Data in Apple Health is never used for advertising or marketing, and never shared with third parties.</li>
+<li>You can turn this off in the app or in the Health app (tap your profile › <strong>Apps › VitalSelfie</strong>). Data already saved to Apple Health stays there until you delete it in the Health app.</li>
+</ul>
+<h2>3a. Backup &amp; sync (optional, Pro)</h2>
+<p>If you choose <strong>Settings › Backup &amp; sync › Continue with Apple</strong>, the app creates an account and backs up your history so you can restore it on a new iPhone.</p>
+<ul>
+<li><strong>Account:</strong> created through Sign in with Apple. We receive a user ID and, if you choose to share it, your email address (which can be Apple's private relay address). No password.</li>
+<li><strong>What is backed up:</strong> the items in section 2 (scan results, check-ins, plan activity, your profile).</li>
+<li><strong>What is never backed up:</strong> camera video or images, face geometry, and anything read from Apple Health.</li>
+<li><strong>Where:</strong> stored with our hosting provider Supabase, in the European Union (Ireland), encrypted in transit (HTTPS) and at rest. Access rules on the database mean only your signed-in account can read or change your backup.</li>
+<li><strong>Why:</strong> only to give you your backup back. Never used for advertising, never sold, never shared with third parties except Supabase, which processes it on our behalf.</li>
+<li><strong>Your control:</strong> turn off automatic backup, sign out, or use <strong>Delete cloud backup &amp; account</strong> to permanently erase your backup and account from our servers. Your history on the iPhone is not affected.</li>
+</ul>
+<h2>4. Purchases</h2>
+<p>Subscriptions are bought through Apple's App Store. Apple handles payment and your payment details; we never receive them.</p>
+<p>We use <strong>RevenueCat</strong> to check whether your subscription is active, across devices. RevenueCat receives your App Store purchase receipts, a random app user ID (or your backup account ID, if you sign in to Backup &amp; sync), your device's country and app version. It never receives your scans, results or health data. RevenueCat processes this on our behalf; see <a href="https://revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+<h2>4a. Crash reports and usage analytics</h2>
+<p>We use <strong>Google Firebase</strong> to keep the app working well:</p>
+<ul>
+<li><strong>Crash reports (Firebase Crashlytics), on by default.</strong> If the app crashes, it sends a technical report: device model, iOS version, app version and where in the code it failed. You can turn this off in <strong>Settings › Help improve VitalSelfie</strong>.</li>
+<li><strong>Usage analytics (Google Analytics for Firebase), only if you agree.</strong> Which screens and features you use (for example "finished a scan" or "opened a meditation"), with a random app ID. It's off until you tap <strong>Share</strong>, and you can change it any time in Settings.</li>
+</ul>
+<p>Neither ever includes your face, video, results (heart rate, HRV, stress, skin), check-ins, notes, or anything from Apple Health. We don't use advertising identifiers, and nothing is used for ads or shared for advertising. Google processes this data on our behalf; see <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+<h2>5. Notifications</h2>
+<p>If you turn on reminders, they are scheduled on your iPhone. No information is sent to us or anyone else to deliver them.</p>
+<h2>6. What we don't do</h2>
+<ul>
+<li>We don't require an account. One is created only if you turn on Backup &amp; sync.</li>
+<li>We don't receive your scans, results or check-ins, unless you back them up (section 3a).</li>
+<li>We don't use advertising, ad identifiers or cross-app tracking, and usage analytics are opt-in.</li>
+<li>We don't sell, rent or share your information.</li>
+</ul>
+<h2>7. Keeping and deleting your data</h2>
+<p>Your data stays on your iPhone until you delete it. A cloud backup is kept until you delete it in the app. If you email us, we keep the message for up to 2 years so we can follow up. You can:</p>
+<ul>
+<li>delete single scans, or trim your history, in <strong>Insights › Scans</strong>;</li>
+<li>delete everything (scans, check-ins and plan history) in <strong>Settings › Your data › Delete all my data</strong>;</li>
+<li>delete the app, which removes all of its data from your iPhone.</li>
+</ul>
+<p>Deleting data in the app does not remove anything you saved to Apple Health; manage that in the Health app. It does not remove a cloud backup either: use <strong>Delete cloud backup &amp; account</strong> for that.</p>
+<h2>8. Your rights</h2>
+<p>Depending on where you live (for example under the EU/UK GDPR or Californian law), you may have rights to access, correct, delete or move your personal data, and to object to or restrict its processing. Unless you use Backup &amp; sync, your health data is held only on your iPhone, so you can use these rights directly in the app as described above. If you use Backup &amp; sync, you can delete your backup and account in the app at any time. For any question about your rights, contact us using the details below. You can also complain to your local data protection authority.</p>
+<p>If you are in the EU or UK, we rely on: your explicit consent for backing up your results (health data) and for usage analytics, which you can withdraw at any time in Settings; our contract with you for your subscription; and our legitimate interest in fixing crashes, which you can turn off in Settings. Supabase, RevenueCat and Google may process data in the United States, protected by the EU-U.S. Data Privacy Framework or the European Commission's Standard Contractual Clauses. In Lithuania, the data protection authority is the State Data Protection Inspectorate (<a href="https://vdai.lrv.lt">vdai.lrv.lt</a>).</p>
+<h2>9. Not a medical device</h2>
+<p>VitalSelfie gives general wellness estimates. It is not a medical device and does not diagnose, treat or prevent any condition. Don't use it to make medical decisions. If you are worried about your health, talk to a doctor.</p>
+<h2>10. Children</h2>
+<p>The app is not intended for children under 16, and we do not knowingly process information about them.</p>
+<h2>11. Changes to this policy</h2>
+<p>If we change how the app handles your information, we will update this policy and the "Last updated" date. For significant changes we will also tell you in the app.</p>
+<h2>12. Contact</h2>
+<p>Vitalijus Žiauga, Lithuania</p>
+<p>Email: <a href="#" data-contact data-subject="VitalSelfie privacy">Send us an email</a></p>
+</main>
+<footer><a href="../">Support</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a>
+<p>© 2026 Vitalijus Žiauga. VitalSelfie gives wellness estimates. It is not a medical device and does not diagnose, treat or prevent any condition.</p></footer>
+</div>
+<script src="../contact.js"></script>
+</body>
+</html>
